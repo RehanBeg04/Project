@@ -1,0 +1,16 @@
+# Environment variables
+.env
+.env.*
+
+# Python
+_pycache_/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
